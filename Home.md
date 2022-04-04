@@ -16,7 +16,7 @@ Consultoria, elaboração e serviços acessórios de projetos arquitetônicos e 
 |  Impacto  |   Perda de clientes |
 | Uma boa solução seria | Sempre poder ter acesso ao sistema de consultas de vendas independente do horário |
 
-# visão geral do produto
+# Visão geral do produto
 
 # Perspectiva do Produto
 O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas e a manutenção dos aparelhos.
