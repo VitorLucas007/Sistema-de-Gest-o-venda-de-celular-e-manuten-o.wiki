@@ -17,9 +17,12 @@ Software para melhorar a gestão, automatizar as vendas e impulsionar seus negó
 
 # Visão geral do produto
 
-# Perspectiva do Produto
+## Perspectiva do Produto
 O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas e a manutenção dos aparelhos.
 
 # Recursos do produto
-## Gastos do Software
-O produto fornecerá uma gama de funções desde gerenciamento de notas fiscais, consulta de vendas, histórico de ordem de serviço e controle de estoque de produtos.
+## Gastos da Gestão 
+O produto fornecerá um ambiente com uma gama de funções desde gerenciamento de notas fiscais, consulta de vendas, histórico de ordem de serviço e controle de estoque de produtos, gastos com reposições de peças no estoque, todas essas funções serão vistas apenas para o CEO da empresa, funcionários e gerentes.
+
+
+
