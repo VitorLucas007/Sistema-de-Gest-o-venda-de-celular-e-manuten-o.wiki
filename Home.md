@@ -1,11 +1,12 @@
 # Introdução
+
 ## Propósito
-Software para melhorar a gestão, automatizar as vendas e impulsionar seus negócios. deixe mais práticos os processos e reduza o trabalho repetitivo e exaustivo.
+
 
 ## Escopo
 
  Gerenciamento sobre Consulta de serviço de reparo, manutenção e venda de celulares, elaboração ,serviços e acessórios.
-
+  software para melhorar a gestão, automatizar as vendas e impulsionar seus negoócios. deixando mais práticos os processos e reduzindo o trabalho repititivo e exausto.
 # Posição
 # Oportunidade 
 # Instrução Do Problema
