@@ -4,7 +4,7 @@ Software para melhorar a gestão, automatizar as vendas e impulsionar seus negó
 
 ## Escopo
 
- Gerenciamento sobre Consulta de serviço de reparo, manutenção e venda de celulares, elaboração e serviços acessórios.
+ Gerenciamento sobre Consulta de serviço de reparo, manutenção e venda de celulares, elaboração ,serviços e acessórios.
 
 # Posição
 # Oportunidade 
