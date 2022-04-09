@@ -1,25 +1,26 @@
-# Introdução
+# 1.Introdução
 
-## Propósito
+## 1.1 Propósito
 
+O objetivo deste documento é de ter uma melhor visão para a gestão de controle para a empresa em questão, melhorando a qualidade do seu serviço ofertado. 
 
-## Escopo
+## 1.3 Escopo
 
- Gerenciamento sobre Consulta de serviço de reparo, manutenção e venda de celulares, elaboração ,serviços e acessórios.
-  software para melhorar a gestão, automatizar as vendas e impulsionar seus negoócios. deixando mais práticos os processos e reduzindo o trabalho repititivo e exausto.
-# Posição
-# Oportunidade 
-# Instrução Do Problema
+Software para melhorar a gestão, automatizar as vendas e impulsionar seus negócios. deixando mais práticos os processos e reduzindo o trabalho repetitivo e exausto. Gerenciamento sobre Consulta de serviço de reparo, manutenção e venda de celulares, serviços e acessórios. 
+
+# 2.Posição
+##  2.1 Oportunidade 
+##  2.2 Instrução Do Problema
 | O Problema  |  Histórico ou consulta de vendas  |
 | ------------------- | ------------------- |
 |  O que afeta | Pode gerar um conflito com o cliente e o gerente |
 |  Impacto  |   Perda de clientes |
 | Uma boa solução seria | Sempre poder ter acesso ao sistema de consultas de vendas independente do horário |
 
-# Visão geral do produto
+# 3.Visão geral do produto
 
-## Perspectiva do Produto
-O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas e a manutenção dos aparelhos.
+## 3.1 Perspectiva do Produto
+O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, emissão de nota, estoque de produtos e a manutenção dos aparelhos.
 
 # Recursos do produto
 ## Gastos da Gestão 
