@@ -16,14 +16,19 @@ Software para melhorar a gestão, automatizar as vendas e impulsionar seus negó
 |  O que afeta | Pode gerar um conflito com o cliente e o gerente |
 |  Impacto  |   Perda de clientes |
 | Uma boa solução seria | Sempre poder ter acesso ao sistema de consultas de vendas independente do horário |
+| Problema | Controle de estoque e consulta ao estoque |
+| ------------------ | ----------------- |
+
+
+
 
 # 3.Visão geral do produto
 
 ## 3.1 Perspectiva do Produto
 O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, emissão de nota, estoque de produtos e a manutenção dos aparelhos.
 
-# Recursos do produto
-## Gastos da Gestão 
+# 4.Recursos do produto
+## 4.1 Gastos da Gestão 
 O produto fornecerá um ambiente com uma gama de funções desde gerenciamento de notas fiscais, consulta de vendas, histórico de ordem de serviço e controle de estoque de produtos, gastos com reposições de peças no estoque, todas essas funções serão vistas apenas para o CEO da empresa, funcionários e gerentes.
 
 
