@@ -16,10 +16,12 @@ Software para melhorar a gestão, automatizar as vendas e impulsionar seus negó
 |  O que afeta | Pode gerar um conflito com o cliente e o gerente |
 |  Impacto  |   Perda de clientes |
 | Uma boa solução seria | Sempre poder ter acesso ao sistema de consultas de vendas independente do horário |
-| Problema | Controle de estoque e consulta ao estoque |
-| ------------------ | ----------------- |
-
-
+# 
+|  Problema  |  Controle de estoque e consulta ao estoque  |
+| ------------------- | ------------------- |
+|  O que afeta |  Desorganização na checagem de estoque de produtos   |
+|  Impacto  | Perda de clientes e desorganização no serviço |
+|  Uma boa solução |  Criação de um banco de dados para poder adicionar, deletar e atualizar os produtos  |
 
 
 # 3.Visão geral do produto
