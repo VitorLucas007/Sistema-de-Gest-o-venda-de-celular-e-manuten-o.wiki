@@ -2,11 +2,11 @@
 
 ## 1.1 Propósito
 
-O objetivo deste documento é de ter uma melhor visão para a gestão de controle para a empresa em questão, melhorando a qualidade do seu serviço ofertado.
+O objetivo deste documento tem por finalidade teruma melhor visão para a gestão de controle para a empresa em questão, melhorando a qualidade do seu serviço ofertado.
 
 ## 1.3 Escopo
 
-Software para melhorar a gestão, automatizar as vendas e impulsionar seus negócios; deixando mais práticos os processos e reduzindo o trabalho repetitivo e exausto. Gerenciamento sobre Consulta de serviço de reparo, manutenção e venda de celulares, serviços e acessórios. 
+este software tem por finalidade  melhorar a gestão,  as vendas e impulsionar seus negócios; deixando mais práticos os processos e reduzindo o trabalho repetitivo e exausto. Gerenciamento sobre Consulta de serviço de reparo, manutenção e venda de celulares, serviços e acessórios. 
 
 # 2.Posição
 ##  2.1 Oportunidade 
