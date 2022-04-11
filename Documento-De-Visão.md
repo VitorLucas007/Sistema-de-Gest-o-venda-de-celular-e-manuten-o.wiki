@@ -6,7 +6,7 @@ O objetivo deste documento tem por finalidade ter uma melhor visão sobre  a ges
 
 ## 1.3 Escopo
 
-este software tem por finalidade  melhorar a gestão,  as vendas e expandir seus negócios; deixando mais práticos os processos e reduzindo o trabalho repetitivo e exausto.além disso temos Gerenciamento de Consulta de serviços de reparo, manutenção e vendas de celulares, serviços e acessórios. 
+este software tem por finalidade  melhorar a gestão,  as vendas e expandir seus negócios; deixando mais práticos os processos e reduzindo o trabalho repetitivo e exausto. além disso temos Gerenciamento de Consulta de serviços de reparo, manutenção e vendas de celulares, serviços e acessórios. 
 
 # 2.Posição
 ##  2.1 Oportunidade 
