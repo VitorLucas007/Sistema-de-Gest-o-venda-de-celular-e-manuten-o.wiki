@@ -2,7 +2,7 @@
 
 ## 1.1 Propósito
 
-O objetivo deste documento tem por finalidade teruma melhor visão para a gestão de controle para a empresa em questão, melhorando a qualidade do seu serviço ofertado.
+O objetivo deste documento tem por finalidade ter uma melhor visão sobre  a gestão de controle da empresa em questão, melhorando a qualidade do seu serviço ofertado.
 
 ## 1.3 Escopo
 
@@ -13,7 +13,7 @@ este software tem por finalidade  melhorar a gestão,  as vendas e impulsionar s
 ##  2.2 Instrução Do Problema
 | O Problema  |  Histórico ou consulta de vendas  |
 | ------------------- | ------------------- |
-|  O que afeta | Pode gerar um conflito com o cliente e o gerente |
+|  O que afeta | Pode gerar um conflito com o cliente e o gerente |r
 |  Impacto  |   Perda de clientes |
 | Uma boa solução seria | Sempre poder ter acesso ao sistema de consultas de vendas independente do horário |
 # 
