@@ -4,7 +4,7 @@
 
 O Projeto é running example da disciplina de Análise e Projeto de Sistemas. 
 
-# Equipe Sol Da Meia Noite
+# Equipe
 
 | Nome | Responsabilidade | E-mail | Github | 
 | -------------- | -------------| -----------| ------------ |
