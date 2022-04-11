@@ -18,7 +18,7 @@ O software, a  ser implementado, deve permitir consulta de serviços de reparo, 
 |  Impacto  |   Perda de clientes |
 | Uma boa solução seria | Sempre poder ter acesso ao sistema de consultas de vendas independente do horário |
 # 
-|  Problema  |  Controle de estoque e consulta ao estoque  |
+|  Problema  |  Controle de estoque   |
 | ------------------- | ------------------- |
 |  O que afeta |  Desorganização na checagem de estoque de produtos   |
 |  Impacto  | Perda de clientes e desorganização no serviço |
