@@ -23,6 +23,15 @@ este software tem por finalidade  melhorar a gestão,  as vendas e expandir seus
 |  Impacto  | Perda de clientes e desorganização no serviço |
 |  Uma boa solução |  Criação de um banco de dados para poder adicionar, deletar e atualizar os produtos  |
 
+## 2.3 Instrução de posição do produto
+| Para | O corpo docente e responsáveis |
+|-------|----------|
+| Que | necessitam de uma ferramenta para o controle de gestão de vendas, emissão de nota e checagem de estoque |
+| O(a) | É uma aplicação web e mobile |
+| Que| Faz o controle e informatiza a  mantendo os funcionários cientes e aumentando o controle sobre a emissão de notas e checagem de estoque  |
+| Diferente | método tradicional feito manualmente usando um caderno para guarda todas as informações |
+| Nosso produto | é um alternativa funcional para o problema existente. |
+
 
 # 3.Visão geral do produto
 
