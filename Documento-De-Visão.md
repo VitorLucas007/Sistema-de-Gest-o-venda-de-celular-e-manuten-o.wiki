@@ -30,7 +30,7 @@ O software, a  ser implementado, deve permitir consulta de serviços de reparo, 
 | Que | necessitam de uma ferramenta para o controle de gestão de vendas, emissão de nota e checagem de estoque |
 | O(a) | É uma aplicação web e mobile |
 | Que| Faz o controle e informatiza a  mantendo os funcionários cientes e aumentando o controle sobre a emissão de notas e checagem de estoque  |
-| Diferente | método tradicional feito manualmente usando um caderno para guarda todas as informações |
+| Diferente | método tradicional feito manualmente usando um caderno para guardar todas as informações |
 | Nosso produto | é um alternativa funcional para o problema existente. |
 
 
