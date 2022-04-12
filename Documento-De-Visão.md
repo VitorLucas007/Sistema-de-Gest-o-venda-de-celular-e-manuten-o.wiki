@@ -41,7 +41,7 @@ O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, e
 
 # 4.Recursos do produto
 ## 4.1 Gastos da Gestão 
-O produto fornecerá um ambiente com uma gama de funções desde gerenciamento de notas fiscais, consulta de vendas, histórico de ordem de serviço e controle de estoque de produtos, gastos com reposições de peças no estoque, todas essas funções serão vistas apenas para o CEO da empresa, funcionários e gerentes.
+O produto fornecerá um ambiente com uma gama de funções desde gerenciamento de notas fiscais, consultas de vendas, histórico de ordem de serviço e controle de estoque de produtos, gastos com reposições de peças no estoque, todas essas funções serão vistas apenas para o CEO da empresa, funcionários e gerentes.
 
 
 
