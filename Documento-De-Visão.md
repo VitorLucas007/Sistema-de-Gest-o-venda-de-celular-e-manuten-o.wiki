@@ -35,7 +35,7 @@ O software, a  ser implementado, deve permitir consulta de serviços de reparo, 
 
 
 # 3.Visão geral do produto
-
+Administrar de maneira mas fácil,com relatórios precisos de cada produto vendido.
 ## 3.1 Perspectiva do Produto
 O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, emissão de nota, estoque de produtos e a manutenção dos aparelhos.
 
