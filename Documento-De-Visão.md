@@ -9,8 +9,11 @@ Este software tem por finalidade  melhorar a gestão das vendas e manutenção d
 O lojista busca com este software expandir seus negócios, tornar seu dia a dia mais práticos e reduzir trabalho repetitivo. 
 O software, a  ser implementado, deve permitir consulta de serviços de reparo, manutenção e vendas de celulares/acessórios. 
 
-# 2.Posição de negócios 
-##  2.1 Oportunidade 
+## 1.3 Visão geral
+Administrar de maneira mas fácil,com relatórios precisos de cada produto vendido.
+
+# 2.Posição
+##  2.1 Oportunidade de negócios 
 ##  2.2 Instrução Do Problema
 | O Problema  |  Histórico ou consulta de vendas  |
 | ------------------- | ------------------- |
@@ -34,13 +37,15 @@ O software, a  ser implementado, deve permitir consulta de serviços de reparo, 
 | Nosso produto | é um alternativa funcional para o problema existente. |
 
 
-# 3.Visão geral do produto
-Administrar de maneira mas fácil,com relatórios precisos de cada produto vendido.
-## 3.1 Perspectiva do Produto
-O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, emissão de nota, estoque de produtos e a manutenção dos aparelhos.
+# 3.Descrições da parte interessada e do usuário
 
-# 4.Recursos do produto
-## 4.1 Gastos da Gestão 
+# 4.Visão geral do produto
+## 4.1 Perspectiva do Produto
+O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, emissão de nota, estoque de produtos e a manutenção dos aparelhos.
+## 4.2 Resumo das capacidades
+
+# 5.Recursos do produto
+## 5.1 Gastos da Gestão 
 O produto fornecerá um ambiente com uma gama de funções desde gerenciamento de notas fiscais, consultas de vendas, histórico de ordem de serviço e controle de estoque de produtos, gastos com reposições de peças no estoque, todas essas funções serão vistas apenas para o CEO da empresa, funcionários e gerentes.
 
 
