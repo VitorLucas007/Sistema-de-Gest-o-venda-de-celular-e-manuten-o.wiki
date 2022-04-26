@@ -48,5 +48,9 @@ O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, e
 ## 5.1 Gastos da Gestão 
 O produto fornecerá um ambiente com uma gama de funções desde gerenciamento de notas fiscais, consultas de vendas, histórico de ordem de serviço e controle de estoque de produtos, gastos com reposições de peças no estoque, todas essas funções serão vistas apenas para o CEO da empresa, funcionários e gerentes.
 
+### 5.2 Consulta do estoque
+controlar a entrada e saída de peças no estoque , verificar a desponibilidade e quantidade de peças desponíveis no estoque.
+###  5.3 Armazenar notas fiscais
+Guardar todos os dados de notas fiscais emitidas pela loja
 
 
