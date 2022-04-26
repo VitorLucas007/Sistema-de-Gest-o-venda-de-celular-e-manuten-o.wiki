@@ -25,7 +25,7 @@ O software, a  ser implementado, deve permitir consulta de serviços de reparo, 
 |  Uma boa solução |  Criação de um banco de dados para poder adicionar, deletar e atualizar os produtos  |
 
 ## 2.3 Instrução de posição do produto
-| Para | O corpo docente e responsáveis |
+| Para | O corpo de Funcionários  |
 |-------|----------|
 | Que | necessitam de uma ferramenta para o controle de gestão de vendas, emissão de nota e checagem de estoque |
 | O(a) | É uma aplicação web e mobile |
