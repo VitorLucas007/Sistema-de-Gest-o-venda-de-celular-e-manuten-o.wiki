@@ -5,7 +5,7 @@
 O objetivo deste documento tem por finalidade ter uma melhor visão sobre  a gestão de controle da empresa em questão, melhorando a qualidade do seu serviço ofertado.
 
 ## 1.2 Escopo
-Este software tem por finalidade  melhorar a gestão das vendas e manuntenção de celulares.
+Este software tem por finalidade  melhorar a gestão das vendas e manutenção de celulares.
 O lojista busca com este software expandir seus negócios, tornar seu dia a dia mais práticos e reduzir trabalho repetitivo. 
 O software, a  ser implementado, deve permitir consulta de serviços de reparo, manutenção e vendas de celulares/acessórios. 
 
