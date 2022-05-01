@@ -10,7 +10,7 @@ O lojista busca com este software expandir seus negócios, tornar seu dia a dia 
 O software, a  ser implementado, deve permitir consulta de serviços de reparo, manutenção e vendas de celulares/acessórios. 
 
 ## 1.3 Visão geral
-Administrar de maneira mas fácil,com relatórios precisos de cada produto vendido.
+Administrar de maneira mas fácil, com relatórios precisos de cada produto vendido.
 
 # 2.Posição
 ##  2.1 Oportunidade de negócios 
@@ -38,18 +38,62 @@ Administrar de maneira mas fácil,com relatórios precisos de cada produto vendi
 
 
 # 3.Descrições da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
+| Nome  |  Descrição  |  Responsabilidade |
+| ------------------- | ------------------- | --------- |
+|  Equipe de desenvolvimento |  Estudantes do Instituto Federal Do Piauí da disciplina de Analise e projeto de sistemas. | Desenvolver e Implementar o software. |
+|  Equipe de gestão de projeto | Estudantes do Instituto Federal Do Piauí da disciplina de Analise e projeto de sistemas | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
+|  Clientes | Empresa de Gestão venda de celular e manutenção | Disponibilizar informações sobre os clientes, funcionários e produtos.  |
+
+## 3.2 Resumo do usuário
+| Nome | Descrição |
+| ---- | ---- | 
+| Cliente | Utilizara o software para a verificar produtos, promoções e agendamento para manutenção. |
+| Funcionários | Serão notificados sobre a saída de peças, serviços feitos, notas emitidas, disponibilidade de serviço. |
+
+## 3.3 Ambiente do usuário
+
+## 3.4 Perfil dos usuários 
+### 3.4.1 Funcionários
+| Representantes | Milton |
+| ----- | ----- |
+| Descrição | Gerente do setor de manutenção |
+| Tipo | Atendente |
+| Responsabilidades | Atender clientes, informa-los sobre promoções de produtos e agendar serviços. |
+| Critérios de sucesso | Diminuir a perca de clientela e buscar sempre ter o melhor atendimento. |
+| Envolvimento | Alto |
+| Comentário/Problemas | - |
+
+### 3.4.2
+| Representantes | Cliente |
+| ----- | ----- |
+| Descrição | Cliente com registro na loja |
+| Tipo | - |
+| Responsabilidades | Utilizar o cartão fidelidade para obter descontos.  |
+| Critérios de sucesso | - |
+| Envolvimento | Alto |
+| Comentário/Problemas | Por não ser uma obrigatoriedade, alguns clientes podem não usar o software e diminuir a adesão do sistema. |
+
+### 3.5 Principais necessidades da parte interessada ou do usuários
+| Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
+| ----- | ------ | ------ | ------ | ------- |
+| Gerir todas as informações de produtos vendidos e manutenções feitas. | Alta | Manter o controle de estoque sempre atualizado. | Método manual e ineficiente, utilizando o aplicativo de gestão. | Exercer uma gerencia bem mais eficiente com o auxilio do software e mais confiabilidade. | 
+| Notificar clientes | Alto | Informar clientela sobre promoções e validade do cartão de fidelidade. | Os clientes recebem um E-mail e uma mensagem via Whatzapp sobre os dados do cartão fidelidade e se deseja atualiza-lo, mas só pode ser atualizado de forma presencial. |  Cliente ira receber um E-mail e uma mensagem via Whatzapp sobre a chegada de novas promoções, produtos do seu interesse. |   
 
 # 4.Visão geral do produto
 ## 4.1 Perspectiva do Produto
 O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, emissão de nota, estoque de produtos e a manutenção dos aparelhos.
 ## 4.2 Resumo das capacidades
-
+| Beneficio para o cliente | Recursos de suporte |
+| ------ | ------- | 
+| Possuir um controle entrada e saída e produtos e manutenções feitas. | A entra e saída de produtos devem ser registradas via software pelo atendente. |
+| Atualização do cartão fidelidade. | Deve sempre estar registrado no sistema a data de emissão do cartão e informações que foram pedidas do cliente. |
 # 5.Recursos do produto
 ## 5.1 Gastos da Gestão 
 O produto fornecerá um ambiente com uma gama de funções desde gerenciamento de notas fiscais, consultas de vendas, histórico de ordem de serviço e controle de estoque de produtos, gastos com reposições de peças no estoque, todas essas funções serão vistas apenas para o CEO da empresa, funcionários e gerentes.
 
 ### 5.2 Consulta do estoque
-controlar a entrada e saída de peças no estoque , verificar a desponibilidade e quantidade de peças desponíveis no estoque.
+controlar a entrada e saída de peças no estoque , verificar a disponibilidade e quantidade de peças disponíveis no estoque.
 ###  5.3 Armazenar notas fiscais
 Guardar todos os dados de notas fiscais emitidas pela loja
 
