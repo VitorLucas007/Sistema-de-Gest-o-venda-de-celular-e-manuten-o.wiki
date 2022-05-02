@@ -15,7 +15,7 @@ Administrar de maneira mas fácil, com relatórios precisos de cada produto vend
 # 2.Posição
 ##  2.1 Oportunidade de negócios 
 A forma como se dar o controle do sistema de gestão de venda de celular e manuntenção, deve se adequar as necessidades dos clientes e manter os dados das compras acessiveis aos clientes.
-Nosso projeto visa solucionar os problemas da empresapor meio da informatização dos  funcionários por meio dos software de gestão de vendas de manuntenção .
+Nosso projeto visa solucionar os problemas da empresa por meio da informatização dos  funcionários por meio dos software de gestão de vendas de manuntenção .
 ##  2.2 Instrução Do Problema
 | O Problema  |  Histórico ou consulta de vendas  |
 | ------------------- | ------------------- |
