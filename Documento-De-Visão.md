@@ -52,6 +52,7 @@ Administrar de maneira mas fácil, com relatórios precisos de cada produto vend
 | Funcionários | Serão notificados sobre a saída de peças, serviços feitos, notas emitidas, disponibilidade de serviço. |
 
 ## 3.3 Ambiente do usuário
+O software será usado em todos os navegadores, tendo seu uso otimizado para o Google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
 
 ## 3.4 Perfil dos usuários 
 ### 3.4.1 Funcionários
