@@ -10,7 +10,7 @@ O lojista busca com este software expandir seus negócios, tornar seu dia a dia 
 O software, a  ser implementado, deve permitir consulta de serviços de reparo, manutenção e vendas de celulares/acessórios. 
 
 ## 1.3 Visão geral
-Administrar de maneira mas fácil, com relatórios precisos de cada produto vendido.
+Administrar de maneira fácil a gestão de vendas, manutenção e notas emitidas. Sempre guardando os dados no banco de dados da empresa.
 
 # 2.Posição
 ##  2.1 Oportunidade de negócios 
