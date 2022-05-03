@@ -14,8 +14,8 @@ Administrar de maneira mas fácil, com relatórios precisos de cada produto vend
 
 # 2.Posição
 ##  2.1 Oportunidade de negócios 
-A forma como se dar o controle do sistema de gestão de venda de celular e manuntenção, deve se adequar as necessidades dos clientes e manter os dados das compras acessiveis aos clientes.
-Nosso projeto visa solucionar os problemas da empresa por meio da informatização dos  funcionários por meio dos software de gestão de vendas de manuntenção .
+A forma como se dar o controle do sistema de gestão de venda de celular e manutenção, deve se adequar as necessidades dos clientes e manter os dados das compras acessíveis aos clientes.
+Nosso projeto visa solucionar os problemas da empresa por meio da informatização dos funcionários por meio do software de gestão de vendas de manutenção .
 ##  2.2 Instrução Do Problema
 | O Problema  |  Histórico ou consulta de vendas  |
 | ------------------- | ------------------- |
@@ -54,7 +54,7 @@ Nosso projeto visa solucionar os problemas da empresa por meio da informatizaç�
 | Funcionários | Serão notificados sobre a saída de peças, serviços feitos, notas emitidas, disponibilidade de serviço. |
 
 ## 3.3 Ambiente do usuário
-O software será usado em todos os navegadores, tendo seu uso otimizado para o Google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
+O software será usado em todos os navegadores, tendo seu uso otimizado para o Google Chrome e Firefox devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
 
 ## 3.4 Perfil dos usuários 
 ### 3.4.1 Funcionários
@@ -89,7 +89,7 @@ O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, e
 ## 4.2 Resumo das capacidades
 | Beneficio para o cliente | Recursos de suporte |
 | ------ | ------- | 
-| Possuir um controle entrada e saída e produtos e manutenções feitas. | A entra e saída de produtos devem ser registradas via software pelo atendente. |
+| Possuir um controle entrada e saída e produtos e manutenções feitas. | A entrada e saída de produtos devem ser registradas via software pelo atendente. |
 | Atualização do cartão fidelidade. | Deve sempre estar registrado no sistema a data de emissão do cartão e informações que foram pedidas do cliente. |
 # 5.Recursos do produto
 ## 5.1 Gastos da Gestão 
