@@ -45,7 +45,7 @@ Nosso projeto visa solucionar os problemas da empresa por meio da informatizaç�
 | ------------------- | ------------------- | --------- |
 |  Equipe de desenvolvimento |  Estudantes do Instituto Federal Do Piauí da disciplina de Analise e projeto de sistemas. | Desenvolver e Implementar o software. |
 |  Equipe de gestão de projeto | Estudantes do Instituto Federal Do Piauí da disciplina de Analise e projeto de sistemas | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
-|  Clientes | Empresa de Gestão venda de celular e manutenção | Disponibilizar informações sobre os clientes, funcionários e produtos.  |
+|  Empresa | A Empresa de gestão venda de celular e manutenção | Disponibilizar informações sobre os clientes, funcionários e produtos.  |
 
 ## 3.2 Resumo do usuário
 | Nome | Descrição |
@@ -61,7 +61,7 @@ O software será usado em todos os navegadores, tendo seu uso otimizado para o G
 | Representantes | Milton |
 | ----- | ----- |
 | Descrição | Gerente do setor de manutenção |
-| Tipo | Atendente |
+| Tipo | Gerente/Atendente |
 | Responsabilidades | Atender clientes, informa-los sobre promoções de produtos e agendar serviços. |
 | Critérios de sucesso | Diminuir a perca de clientela e buscar sempre ter o melhor atendimento. |
 | Envolvimento | Alto |
