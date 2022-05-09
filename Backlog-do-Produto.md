@@ -3,7 +3,7 @@
 | Indetificador | Historia | Pontuação |
 | ------------- | -------- | --------- |
 |US01 | Eu como gerente desejo manter uma lista de todos os serviços realizados na loja .|0|
-|US02 | EU  como gerente desejo manter uma lista com todos os cadastros de clientes feitos na loja.|0|
+|US02 | Eu  como gerente desejo manter uma lista com todos os cadastros de clientes feitos na loja.|0|
 |US03 | | |
 |US04 | | |
 |US05 | | |
