@@ -2,7 +2,7 @@
 
 | Indetificador | Historia | Pontuação |
 | ------------- | -------- | --------- |
-|US01 | | | 
+|US01 | | |     Eu como gerente desejo manter e estabelecer os sistemas e mecanismos informatizados que permitem monitorar o desempenho do equipamento, bem como controlar o status das diferentes instalações.Embora o monitoramento de seu bom estado e operação seja uma tarefa na quql participam todos os menbros do departamento de manuntenção, o gerente centraliza a observação geral e detalhada dos equipamentos.
 |US02 | | |
 |US03 | | |
 |US04 | | |
