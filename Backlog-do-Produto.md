@@ -4,8 +4,8 @@
 | ------------- | -------- | --------- |
 |US01 | Eu como gerente desejo manter uma lista de todos os serviços realizados na loja .|0|
 |US02 | Eu  como gerente desejo manter uma lista com todos os cadastros de clientes feitos na loja.|0|
-|US03 | | |
-|US04 | | ||Eu como gerente quero otimizar processos para realizar atendimentos de forma organizada e sistemica.
+|US03 | Eu  como gerente desejo controlar os custos da loja. |0|
+|US04 | | |
 |US05 | | |
 |US06 | | |
 |US07 | | | 
