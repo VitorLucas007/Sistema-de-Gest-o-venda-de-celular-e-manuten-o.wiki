@@ -6,7 +6,7 @@
 |US02 | Eu  como gerente desejo manter uma lista com todos os cadastros de clientes feitos na loja.|0|
 |US03 | Eu  como gerente desejo controlar os custos da loja. |0|
 |US04 |Eu  como funcionário posso fazer o pedido de produtos e ter o controle de todos os serviços realizados por eles.| |
-|US05 |Eu com funcionário posso controlar os custos.|0|
+|US05 |Eu como funcionário posso controlar os custos.|0|
 |US05 | | | | |
 |US06 | | |
 |US07 | | | 
