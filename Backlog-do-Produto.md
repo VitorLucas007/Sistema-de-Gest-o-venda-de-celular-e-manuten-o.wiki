@@ -9,7 +9,7 @@
 |US05 |Eu  como funcionário posso fazer o pedido de produtos e ter o controle de todos os serviços realizados por eles.|0|
 |US06 | | | | 
 |US07 |Eu como Ceo posso resolver e tomar decisões importantes, gerenciar os recursos da empresa e atuar como o ponto central de comunicação entre o operacional e o conselho de administração.|0|
-|US08 | | | 
+|US08 |Eu como Atendente atendo as demandas de solicitações dos clientes,verifico as necessidades de agendar visitas para vistorias técnica.|0|
 |US09 | | |
 |US10 | | |
 |US11 | | |
