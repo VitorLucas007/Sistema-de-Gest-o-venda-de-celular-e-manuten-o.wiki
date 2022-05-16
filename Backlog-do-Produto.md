@@ -7,14 +7,13 @@
 |US03 | Eu  como gerente desejo controlar os custos da loja. |0|
 |US04 | Eu como Técnico Fasso consertos, manutenção de celulares, troca, reparo de peças, atualização de sistemas e desbloqueio de aparelhos..| |
 |US05 |Eu  como funcionário posso fazer o pedido de produtos e ter o controle de todos os serviços realizados por eles.| |
-|US05 | | | | |
-|US06 | | |
-|US07 | | | 
-|US08 | | |
+|US06 | | | | |
+|US07 | | |
+|US08 | | | 
 |US09 | | |
 |US10 | | |
-|US11 | | | 
-|US12 | | |
+|US11 | | |
+|US12 | | | 
 |US13 | | |
 |US14 | | |
 |US15 | | |
@@ -26,5 +25,5 @@
 |US21 | | |
 |US22 | | |
 |US23 | | |
-|US24| | |
+|US24 | | |
 |US25 | | |
