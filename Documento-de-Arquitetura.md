@@ -14,11 +14,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrição de casos de usos
 | Casos de uso | Descrição |
 | ------------ | --------- |
-| Manter Serviços | | 
-| Manter item de serviços |
-| Manter peças |
-| Verificar estoque | 
-| Registrar vendas |
-| Armazenar notas fiscais |
+| UCO1 Manter Serviços | Criar, alterar ou deletar um serviço | 
+| UCO2 Manter estoque | Criar, alterar ou deletar um produto no estoque | 
+| UCO3 Manter Clientes | Criar, alterar ou deletar um cliente do sistema |
+| UCO4 Manter Funcionário | Criar, alterar ou deletar um funcionário do sistema |
+| UCO5 Registrar vendas | Registrar uma nova venda feita |
+| UCO6 Visualizar notas fiscais emitidas | Acessar notas fiscais dos serviços feitos |
+| UCO7 Fazer Login | Acessar a funcionalidades do sistema |
+| UCO8 Visualizar promoções | Acessar a área de promoções |
+| UCO9 Registrar serviços | Registrar data e hora de serviços feitos | 
 
 
