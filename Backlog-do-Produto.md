@@ -7,7 +7,7 @@
 |US03 | Eu  como gerente desejo controlar os custos da loja. |0|
 |US04 | Eu como Técnico  posso cadastrar os serviços realizados na loja.|0|
 |US05 |Eu  como funcionário posso fazer o pedido de produtos e ter o controle de todos os serviços realizados por eles.|0|
-|US06 | | | | 
+|US06 | Eu como gestor faço o processo de supervisionar o funcionamento regular dos recursos técnicos.|0
 |US07 |Eu como Ceo posso resolver e tomar decisões importantes, gerenciar os recursos da empresa e atuar como o ponto central de comunicação entre o operacional e o conselho de administração.|0|
 |US08 |Eu como Atendente atendo as demandas de solicitações dos clientes,verifico as necessidades de agendar visitas para vistorias técnica.|0| 
 |US09 |Eu como vendedor posso vender acessórios para celular, capas, fones de ouvido, películas protetoras, cabos, carregadores e suportes para celulares.|0|
