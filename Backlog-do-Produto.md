@@ -11,7 +11,7 @@
 |US07 |Eu como Ceo posso resolver e tomar decisões importantes, gerenciar os recursos da empresa e atuar como o ponto central de comunicação entre o operacional e o conselho de administração.|0|
 |US08 |Eu como Atendente atendo as demandas de solicitações dos clientes,verifico as necessidades de agendar visitas para vistorias técnica.|0| 
 |US09 |Eu como vendedor posso vender acessórios para celular, capas, fones de ouvido, películas protetoras, cabos, carregadores e suportes para celulares.|0|
-|US10 | | |
+|US10 |Eu como cliente gostaria de ver os serviços desponíveis na loja. |0|.
 |US11 | | |
 |US12 | | | 
 |US13 | | |
