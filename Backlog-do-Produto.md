@@ -12,7 +12,7 @@
 |US08 |Eu como Atendente atendo as demandas de solicitações dos clientes,verifico as necessidades de agendar visitas para vistorias técnica.|0| 
 |US09 |Eu como vendedor posso vender acessórios para celular, capas, fones de ouvido, películas protetoras, cabos, carregadores e suportes para celulares.|0|
 |US10 |Eu como cliente gostaria de ver os serviços desponíveis na loja. |0|.
-|US11 | | |
+|US11 |Eu como cliente gostaria de agendar visita técnica na loja. |0|.
 |US12 | | | 
 |US13 | | |
 |US14 | | |
