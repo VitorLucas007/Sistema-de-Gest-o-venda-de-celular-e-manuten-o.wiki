@@ -10,7 +10,7 @@
 |US06 | | | | 
 |US07 |Eu como Ceo posso resolver e tomar decisões importantes, gerenciar os recursos da empresa e atuar como o ponto central de comunicação entre o operacional e o conselho de administração.|0|
 |US08 | | | 
-|US09 |Eu como vendedor posso vender acessórios para celular, capas, fones de ouvido, películas protetoras, cabos, carregadores e suportes para celulares.  | |
+|US09 |Eu como vendedor posso vender acessórios para celular, capas, fones de ouvido, películas protetoras, cabos, carregadores e suportes para celulares.|0|
 |US10 | | |
 |US11 | | |
 |US12 | | | 
