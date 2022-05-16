@@ -5,7 +5,7 @@
 |US01 | Eu como gerente desejo manter uma lista de todos os serviços realizados na loja .|0|
 |US02 | Eu  como gerente desejo manter uma lista com todos os cadastros de clientes feitos na loja.|0|
 |US03 | Eu  como gerente desejo controlar os custos da loja. |0|
-|US04 | Eu como Técnico Faço consertos, manutenção de celulares, troca, reparo de peças, atualização de sistemas e desbloqueio de aparelhos.|0|
+|US04 | Eu como Técnico  posso cadastrar os serviços realizados na loja.|0|
 |US05 |Eu  como funcionário posso fazer o pedido de produtos e ter o controle de todos os serviços realizados por eles.|0|
 |US06 | | | | 
 |US07 |Eu como Ceo posso resolver e tomar decisões importantes, gerenciar os recursos da empresa e atuar como o ponto central de comunicação entre o operacional e o conselho de administração.|0|
