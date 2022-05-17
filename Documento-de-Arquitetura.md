@@ -9,8 +9,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.1 Atores de casos de uso
 | Ator | Descrição |
 | ---- | --------- |
-| Cliente | O cliente pode visualiza o portfólio de produtos disponíveis e serviços disponíveis |
-|Funcionário | O funcionário registra vendas, armazena notas fiscais, verifica o estoque |
+| Cliente | O cliente pode visualiza o portfólio de produtos disponíveis, serviços disponíveis e agendar visitas técnicas na loja ou a domicilio |
+|Funcionário | O funcionário registra vendas, armazena notas fiscais, verifica e visualiza o estoque o estoque |
 ## 2.2 Descrição de casos de usos
 | Casos de uso | Descrição |
 | ------------ | --------- |
@@ -19,7 +19,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UCO3 Registrar vendas | Registrar uma nova venda feita |
 | UCO4 Armazenar/Visualizar notas fiscais emitidas | Acessar notas fiscais dos serviços feitos |
 | UCO5 Fazer Login | Acessar as funcionalidades do sistema |
-| UCO6 |
+| UCO6 | |
 
 
 
