@@ -15,7 +15,7 @@
 |US11 |Eu como cliente gostaria de agendar visita técnica na loja. |0|.
 |US12 | Eu como cliente gostaria de agendar uma visita técnica a domicilio | 0 | 
 |US13 |Eu como gerente analiso todos os aspectos que fazem parte da área de vendas|0|  
-|US14 | | |
+|US14 |Eu como gestor gostaria de realize a contabilização do inventário do estoque.|0|
 |US15 | | |
 |US16 | | |
 |US17 | | |
