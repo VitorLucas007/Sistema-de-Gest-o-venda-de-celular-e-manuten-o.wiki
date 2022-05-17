@@ -7,7 +7,7 @@ O objetivo deste documento tem por finalidade ter uma melhor visão sobre  a ges
 ## 1.2 Escopo
 Este software tem por finalidade  melhorar a gestão das vendas e manutenção de celulares.
 O lojista busca com este software expandir seus negócios, tornar seu dia a dia mais práticos e reduzir trabalho repetitivo. 
-O software, a  ser implementado, deve permitir consulta de serviços de reparo, manutenção e vendas de celulares/acessórios. 
+O software, a  ser implementado, deve permitir consulta de serviços de reparo, manutenção.
 
 ## 1.3 Visão geral
 Administrar de maneira fácil a gestão de vendas, manutenção e notas emitidas. Sempre guardando os dados no banco de dados da empresa.
@@ -81,7 +81,7 @@ O software será usado em todos os navegadores, tendo seu uso otimizado para o G
 | Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
 | ----- | ------ | ------ | ------ | ------- |
 | Gerir todas as informações de produtos vendidos e manutenções feitas. | Alta | Manter o controle de estoque sempre atualizado. | Método manual e ineficiente, utilizando o aplicativo de gestão. | Exercer uma gerencia bem mais eficiente com o auxilio do software e mais confiabilidade. | 
-| Notificar clientes | Alto | Informar clientela sobre promoções e validade do cartão de fidelidade. | Os clientes recebem um E-mail e uma mensagem via Whatzapp sobre os dados do cartão fidelidade e se deseja atualiza-lo, mas só pode ser atualizado de forma presencial. |  Cliente ira receber um E-mail e uma mensagem via Whatzapp sobre a chegada de novas promoções, produtos do seu interesse. |   
+| Notificar clientes | Alto | Informar clientela sobre promoções e validade do cartão de fidelidade. | Os clientes recebem um E-mail e uma mensagem via WhatsApp sobre os dados do cartão fidelidade e se deseja atualiza-lo, mas só pode ser atualizado de forma presencial. |  Cliente ira receber um E-mail e uma mensagem via WhatsApp sobre a chegada de novas promoções, produtos do seu interesse. |   
 
 # 4.Visão geral do produto
 ## 4.1 Perspectiva do Produto
