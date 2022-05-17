@@ -1,6 +1,6 @@
 # 1.Introdução
 ## 1.1 Finalidade
-Este documento possui como finalidade a elucidação das questões a implementação arquitetural do projeto de gestão de manutenção e venda de celulares, desenvolvido nas disciplinas de Análise e Projeto de Sistemas, que possui como cliente principal a empresa em questão.
+Este documento possui como finalidade a elucidação das questões a implementação arquitetural do projeto de gestão de manutenção, desenvolvido nas disciplinas de Análise e Projeto de Sistemas, que possui como cliente principal a empresa em questão.
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2 Visão dos casos de uso
