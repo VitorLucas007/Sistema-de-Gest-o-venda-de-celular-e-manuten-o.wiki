@@ -10,18 +10,16 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Ator | Descrição |
 | ---- | --------- |
 | Cliente | O cliente pode visualiza o portfólio de produtos disponíveis e serviços disponíveis |
-|Funcionário | O funcionário registra vendas,armazena notas fiscais, verifica o estoque |
+|Funcionário | O funcionário registra vendas, armazena notas fiscais, verifica o estoque |
 ## 2.2 Descrição de casos de usos
 | Casos de uso | Descrição |
 | ------------ | --------- |
 | UCO1 Manter Serviços | Criar, alterar ou deletar um serviço | 
-| UCO2 Manter estoque | Criar, alterar ou deletar um produto no estoque | 
-| UCO3 Manter Clientes | Criar, alterar ou deletar um cliente do sistema |
-| UCO4 Manter Funcionário | Criar, alterar ou deletar um funcionário do sistema |
-| UCO5 Registrar vendas | Registrar uma nova venda feita |
-| UCO6 Visualizar notas fiscais emitidas | Acessar notas fiscais dos serviços feitos |
-| UCO7 Fazer Login | Acessar a funcionalidades do sistema |
-| UCO8 Visualizar promoções | Acessar a área de promoções |
-| UCO9 Registrar serviços | Registrar data e hora de serviços feitos | 
+| UCO2 Visualizar/Verificar estoque | Visualizar e Verificar estoque de produtos | 
+| UCO3 Registrar vendas | Registrar uma nova venda feita |
+| UCO4 Armazenar/Visualizar notas fiscais emitidas | Acessar notas fiscais dos serviços feitos |
+| UCO5 Fazer Login | Acessar as funcionalidades do sistema |
+| UCO6 |
+
 
 
