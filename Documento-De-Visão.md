@@ -5,17 +5,17 @@
 O objetivo deste documento tem por finalidade ter uma melhor visão sobre  a gestão de controle da empresa em questão, melhorando a qualidade do seu serviço ofertado.
 
 ## 1.2 Escopo
-Este software tem por finalidade  melhorar a gestão das vendas e manutenção de celulares.
+Este software tem por finalidade  melhorar a gestão de manutenção de celulares.
 O lojista busca com este software expandir seus negócios, tornar seu dia a dia mais práticos e reduzir trabalho repetitivo. 
 O software, a  ser implementado, deve permitir consulta de serviços de reparo, manutenção.
 
 ## 1.3 Visão geral
-Administrar de maneira fácil a gestão de vendas, manutenção e notas emitidas. Sempre guardando os dados no banco de dados da empresa.
+Administrar de maneira fácil a gestão de manutenção de celulares e notas emitidas. Sempre guardando os dados no banco de dados da empresa.
 
 # 2.Posição
 ##  2.1 Oportunidade de negócios 
-A forma como se dar o controle do sistema de gestão de venda de celular e manutenção, deve se adequar as necessidades dos clientes e manter os dados das compras acessíveis aos clientes.
-Nosso projeto visa solucionar os problemas da empresa por meio da informatização dos funcionários por meio do software de gestão de vendas de manutenção .
+A forma como se dar o controle do sistema de gestão de manutenção, deve se adequar as necessidades dos clientes e manter os dados das compras acessíveis aos clientes.
+Nosso projeto visa solucionar os problemas da empresa por meio da informatização dos funcionários por meio do software de gestão  de manutenção de celulares .
 ##  2.2 Instrução Do Problema
 | O Problema  |  Histórico ou consulta de vendas  |
 | ------------------- | ------------------- |
@@ -32,7 +32,6 @@ Nosso projeto visa solucionar os problemas da empresa por meio da informatizaç�
 ## 2.3 Instrução de posição do produto
 | Para | O corpo de Funcionários  |
 |-------|----------|
-| Que | necessitam de uma ferramenta para o controle de gestão de vendas, emissão de nota e checagem de estoque |
 | O(a) | É uma aplicação web e mobile |
 | Que| Faz o controle e informatiza a  mantendo os funcionários cientes e aumentando o controle sobre a emissão de notas e checagem de estoque  |
 | Diferente | método tradicional feito manualmente usando um caderno para guardar todas as informações |
@@ -45,7 +44,7 @@ Nosso projeto visa solucionar os problemas da empresa por meio da informatizaç�
 | ------------------- | ------------------- | --------- |
 |  Equipe de desenvolvimento |  Estudantes do Instituto Federal Do Piauí da disciplina de Analise e projeto de sistemas. | Desenvolver e Implementar o software. |
 |  Equipe de gestão de projeto | Estudantes do Instituto Federal Do Piauí da disciplina de Analise e projeto de sistemas | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
-|  Empresa | A Empresa de gestão venda de celular e manutenção | Disponibilizar informações sobre os clientes, funcionários e produtos.  |
+|  Empresa | A Empresa de gestão de manutenção de celulares| Disponibilizar informações sobre os clientes, funcionários e produtos.  |
 
 ## 3.2 Resumo do usuário
 | Nome | Descrição |
@@ -85,7 +84,7 @@ O software será usado em todos os navegadores, tendo seu uso otimizado para o G
 
 # 4.Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema vai oferecer uma maneira eficiente de controlar a gestão de vendas, emissão de nota, estoque de produtos e a manutenção dos aparelhos.
+O sistema vai oferecer uma maneira eficiente de controlar a emissão de nota, estoque de produtos e a manutenção dos aparelhos.
 ## 4.2 Resumo das capacidades
 | Beneficio para o cliente | Recursos de suporte |
 | ------ | ------- | 
