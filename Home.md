@@ -1,1 +1,1 @@
-Sistema de Gestão venda de celular e manutenção
+Sistema de Gestão de manutenção de celulares
