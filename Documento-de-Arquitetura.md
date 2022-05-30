@@ -4,13 +4,12 @@ Este documento possui como finalidade a elucidação das questões a implementa�
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2 Visão dos casos de uso
-![](/home/aluno/Downloads/Untitled Diagram.drawio (1).png)
-
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/102621537/171045254-42cc6f4e-1ec3-431d-9c4f-357edcac3b8c.png)
 ## 2.1 Atores de casos de uso
 | Ator | Descrição |
 | ---- | --------- |
 | Cliente | O cliente pode visualiza o portfólio de produtos disponíveis, serviços disponíveis e agendar visitas técnicas na loja ou a domicilio |
-|Funcionário | O funcionário registra vendas, armazena notas fiscais, verifica e visualiza o estoque o estoque |
+|Funcionário | O funcionário registra vendas, armazena notas fiscais, verifica e visualiza o estoque|
 ## 2.2 Descrição de casos de usos
 | Casos de uso | Descrição |
 | ------------ | --------- |
