@@ -18,7 +18,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UCO3 Registrar vendas | Registrar uma nova venda feita |
 | UCO4 Armazenar/Visualizar notas fiscais emitidas | Acessar notas fiscais dos serviços feitos |
 | UCO5 Fazer Login | Acessar as funcionalidades do sistema |
-| UCO6 | |
+
 
 
 
