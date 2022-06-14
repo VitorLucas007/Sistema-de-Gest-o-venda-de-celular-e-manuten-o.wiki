@@ -5,17 +5,16 @@
 |US01 | Eu como Funcionário desejo manter uma lista de todos os clientes .|0|
 |US02 | Eu  como Funcionário desejo manter notas fiscais emitidas na loja.|0|
 |US03 | Eu  como Funcionário desejo fazer login no sistema. |0|
-|US04 | Eu como Técnico  posso cadastrar os serviços realizados na loja.|0|
-|US05 |Eu  como gerente gostaria de cadastrar produtos.|0|
-|US06 | Eu como gerente gostaria de supervisionar o funcionamento regular dos recursos técnicos da loja.|0
-|US07 |Eu como CEO posso resolver e tomar decisões importantes, gerenciar os recursos da empresa e atuar como o ponto central de comunicação entre o operacional e o conselho de administração.|0|
-|US08 |Eu como Atendente atendo as demandas de solicitações dos clientes, verifico as necessidades de agendar visitas para vistorias técnica.|0| 
-|US09 |Eu como vendedor posso vender serviços|0|
-|US10 |Eu como cliente gostaria de ver os serviços disponíveis na loja. |0|
-|US11 |Eu como cliente gostaria de agendar visita técnica na loja. |0|
-|US12 | Eu como cliente gostaria de agendar uma visita técnica a domicilio. | 0 | 
-|US13 |Eu como gerente analiso todos os aspectos que fazem parte da área de vendas|0|  
-|US14 |Eu como gestor gostaria de realizar a contabilização do inventário do estoque.|0|
+|US04 | Eu como Funcionário  posso manter os serviços realizados na loja.|0|
+|US05 |Eu  como Funcionário gostaria de manter produtos.|0|
+|US06 |Eu como Funcionário atendo as demandas de solicitações dos clientes, verifico as necessidades de agendar visitas para vistorias técnica.|0| 
+|US07 |Eu como Funcionário posso manter serviços|0|
+|US08 |Eu como Cliente gostaria de ver os serviços disponíveis na loja. |0|
+|US09 |Eu como Cliente gostaria de agendar visita técnica na loja. |0|
+|US10 | Eu como Cliente gostaria de agendar uma visita técnica a domicilio. | 0 | 
+|US11 |Eu como Funcionário gostaria de manter o estoque.|0|
+|US12 | Eu como Cliente gostaria ver o andamento do serviço.| 0 |
+|US13 | Eu como Cliente gostaria de visualizar o portifólio de serviços disponiveis.| 0 | 
 
 # Planejamento Das Release
 ## Release 01 - 
