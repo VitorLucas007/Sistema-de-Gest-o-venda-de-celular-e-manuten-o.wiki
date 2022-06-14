@@ -2,9 +2,9 @@
 
 | Identificador | Historia | Pontuação |
 | ------------- | -------- | --------- |
-|US01 | Eu como gerente desejo manter uma lista de todos os serviços realizados na loja .|0|
-|US02 | Eu  como gerente desejo manter uma lista com todos os cadastros de clientes feitos na loja.|0|
-|US03 | Eu  como gerente desejo controlar os custos da loja. |0|
+|US01 | Eu como Funcionário desejo manter uma lista de todos os clientes .|0|
+|US02 | Eu  como Funcionário desejo manter notas fiscais emitidas na loja.|0|
+|US03 | Eu  como Funcionário desejo fazer login no sistema. |0|
 |US04 | Eu como Técnico  posso cadastrar os serviços realizados na loja.|0|
 |US05 |Eu  como gerente gostaria de cadastrar produtos.|0|
 |US06 | Eu como gerente gostaria de supervisionar o funcionamento regular dos recursos técnicos da loja.|0
@@ -16,4 +16,11 @@
 |US12 | Eu como cliente gostaria de agendar uma visita técnica a domicilio. | 0 | 
 |US13 |Eu como gerente analiso todos os aspectos que fazem parte da área de vendas|0|  
 |US14 |Eu como gestor gostaria de realizar a contabilização do inventário do estoque.|0|
+
+# Planejamento Das Release
+## Release 01 - 
+> Data de Inicio  Data de Fim 
+### Histórias
+### Valor Agregado
+
 
