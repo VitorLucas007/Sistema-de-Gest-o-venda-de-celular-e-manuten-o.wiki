@@ -10,34 +10,38 @@
 |US06 | Eu como Funcionário gostaria de manter o estoque.|0|
 |US07 | Eu como Cliente gostaria de ver os serviços disponíveis na loja. |0|
 |US08 | Eu como Cliente gostaria de agendar visita técnica na loja. |0|
-|US9 | Eu como Cliente gostaria de agendar uma visita técnica a domicilio. | 0 | 
+|US09 | Eu como Cliente gostaria de agendar uma visita técnica a domicilio. | 0 | 
 |US10 | Eu como Cliente gostaria ver o andamento do serviço.| 0 |
-|US11 | Eu como Cliente gostaria de visualizar o portifólio de serviços disponiveis.| 0 | 
+|US11 | Eu como Cliente gostaria de visualizar o portfólio de serviços disponíveis.| 0 | 
 
 # Planejamento Das Release
-## Release 01 - 
-> Data de Inicio  Data de Fim 
+## Release 01 - Cadastro de Dados
+> Data de Inicio xx-xx-2022 Data de Fim xx-xx-2022 
 ### Histórias
 US01 * Manter Clientes
 US02 * Manter Notas Fiscais
 US03 * Fazer login No Sistema
-US04 * Manter Serviços
-|US05 |* Manter Produto
-|US06 |* Manter Estoque
+US04 * Manter Produto
+US06 * Manter Estoque
 ### Valor Agregado
-O Funcionario conseguira realizar açoes basicas como (cadrastar,deletar, editar e consultar) informaçoes do sistema.
+O Funcionário conseguira realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
-## Release 02 - visualizar o portifólio de serviços disponiveis
-> Data de inicio Data de Fim
+## Release 02 - visualizar o portfólio de serviços disponíveis
+> Data de inicio xx-xx-2022 Data de Fim xx-xx-2022
 ### Historias
-Manter Serviços
-|US07 |* Visualizar serviços disponiveis 
+US05 * Manter Serviços
+US07 * Visualizar serviços disponíveis 
+### Valor Agregado
+O Funcionário poderá realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
 ## Release 03 - Agendamento
+> Data de inicio xx-xx-2022  Data de Fim xx-xx-2022
 
-|US08 |* Agendar visita técnica na loja
-|US09 |* agendar uma visita técnica a domicilio
-|US10 |* visualizar andamento do serviço
-
-
+US08 * Agendar visita técnica na loja
+US09 * Agendar uma visita técnica a domicilio
+US10 * Visualizar andamento do serviço
+US11 * Visualizar o portfólio de serviços disponíveis.
 ### Valor Agregado
+O Cliente poderá realizar o agendamento de uma Visita técnica na loja ou a domicilio e visualizará o andamento do serviço.
+
+
