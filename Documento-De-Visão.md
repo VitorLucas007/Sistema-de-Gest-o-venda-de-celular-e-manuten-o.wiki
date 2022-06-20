@@ -49,19 +49,19 @@ Nosso projeto visa solucionar os problemas da empresa por meio da informatizaç�
 ## 3.2 Resumo do usuário
 | Nome | Descrição |
 | ---- | ---- | 
-| Cliente | Utilizara o software para a verificar produtos, promoções e agendamento para manutenção. |
+| Cliente | Utilizara o software para a visualizar o portfólio de serviços, verificar andamento do serviço, agendamento de serviço, avaliar o serviço. |
 | Funcionários | Serão notificados sobre a saída de peças, serviços feitos, notas emitidas, disponibilidade de serviço. |
 
 ## 3.3 Ambiente do usuário
-O software será usado em todos os navegadores, tendo seu uso otimizado para o Google Chrome e Firefox devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
+O software será usado em todos os navegadores, tendo seu uso otimizado para o Google Chrome e Firefox devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB e um aplicativo para dispositivos Android.
 
 ## 3.4 Perfil dos usuários 
 ### 3.4.1 Funcionários
-| Representantes | Milton |
+| Representantes | Funcionário |
 | ----- | ----- |
-| Descrição | Gerente do setor de manutenção |
-| Tipo | Gerente/Atendente |
-| Responsabilidades | Atender clientes, informa-los sobre promoções de produtos e agendar serviços. |
+| Descrição | Atendente do setor de manutenção |
+| Tipo | Atendente |
+| Responsabilidades | Atender clientes, agendar serviços, registrar serviços feitos. |
 | Critérios de sucesso | Diminuir a perca de clientela e buscar sempre ter o melhor atendimento. |
 | Envolvimento | Alto |
 | Comentário/Problemas | - |
@@ -84,7 +84,7 @@ O software será usado em todos os navegadores, tendo seu uso otimizado para o G
 
 # 4.Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema vai oferecer uma maneira eficiente de controlar a emissão de nota, estoque de produtos e a manutenção dos aparelhos.
+O sistema vai oferecer uma maneira eficiente de controlar a emissão de nota fiscal, estoque de produtos, serviços e a manutenção dos aparelhos.
 ## 4.2 Resumo das capacidades
 | Beneficio para o cliente | Recursos de suporte |
 | ------ | ------- | 
