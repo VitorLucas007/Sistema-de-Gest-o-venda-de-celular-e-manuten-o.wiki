@@ -15,7 +15,7 @@
 |US11 | Eu como Cliente gostaria de visualizar o portfólio de serviços disponíveis.| 0 | 
 
 # Planejamento Das Release
-## Release 01 - Cadastro de Dados
+## Release 01 - gerenciamento de serviços realizados
 > Data de Inicio xx-xx-2022 Data de Fim xx-xx-2022 
 ### Histórias
 * US01  Manter Clientes
