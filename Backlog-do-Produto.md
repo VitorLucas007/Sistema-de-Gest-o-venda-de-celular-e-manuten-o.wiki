@@ -26,7 +26,7 @@
 ### Valor Agregado
 O Funcionário conseguira realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
-![Captura de tela de 2022-06-20 14-36-01(1)(2)](https://user-images.githubusercontent.com/102621823/174657030-c3d7a3b4-c95f-4dc1-b1bd-5807cc652c68.png)
+
 
 
 ## Release 02 - visualizar o portfólio de serviços disponíveis
@@ -37,7 +37,6 @@ O Funcionário conseguira realizar ações básicas como (cadastrar,deletar, edi
 ### Valor Agregado
 O Funcionário poderá realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
-![Captura de tela de 2022-06-20 14-52-01](https://user-images.githubusercontent.com/102621823/174660212-e1be710c-4bca-4f8a-880e-caa1fb9d8316.jpg)
 
 ## Release 03 - Agendamento
 > Data de inicio xx-xx-2022  Data de Fim xx-xx-2022
@@ -50,7 +49,7 @@ O Funcionário poderá realizar ações básicas como (cadastrar,deletar, editar
 O Cliente poderá realizar o agendamento de uma Visita técnica na loja ou a domicilio e visualizará o andamento do serviço.
 
 
-![Captura de tela de 2022-06-20 15-04-38](https://user-images.githubusercontent.com/102621823/174660343-45c4696c-55ff-4eff-8a13-06d6a107a013.png)
+
 
 
 
