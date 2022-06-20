@@ -26,6 +26,9 @@
 ### Valor Agregado
 O Funcionário conseguira realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
+![Captura de tela de 2022-06-20 14-36-01(1)(2)](https://user-images.githubusercontent.com/102621823/174657030-c3d7a3b4-c95f-4dc1-b1bd-5807cc652c68.png)
+
+
 ## Release 02 - visualizar o portfólio de serviços disponíveis
 > Data de inicio xx-xx-2022 Data de Fim xx-xx-2022
 ### Historias
