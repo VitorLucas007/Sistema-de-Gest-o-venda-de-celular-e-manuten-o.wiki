@@ -50,6 +50,7 @@ O Funcionário poderá realizar ações básicas como (cadastrar,deletar, editar
 O Cliente poderá realizar o agendamento de uma Visita técnica na loja ou a domicilio e visualizará o andamento do serviço.
 
 
-![Captura de tela de 2022-06-20 14-36-01(1)(2)](https://user-images.githubusercontent.com/102621823/174660248-62b00715-3c53-4c6b-a2ee-bb6842f575b4.png)
+![Captura de tela de 2022-06-20 15-04-38](https://user-images.githubusercontent.com/102621823/174660343-45c4696c-55ff-4eff-8a13-06d6a107a013.png)
+
 
 
