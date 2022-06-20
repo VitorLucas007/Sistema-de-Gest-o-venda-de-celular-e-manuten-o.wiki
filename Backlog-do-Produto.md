@@ -18,29 +18,29 @@
 ## Release 01 - Cadastro de Dados
 > Data de Inicio xx-xx-2022 Data de Fim xx-xx-2022 
 ### Histórias
-US01 * Manter Clientes
-US02 * Manter Notas Fiscais
-US03 * Fazer login No Sistema
-US04 * Manter Produto
-US06 * Manter Estoque
+* US01  Manter Clientes
+* US02  Manter Notas Fiscais
+* US03  Fazer login No Sistema
+* US04  Manter Produto
+* US06  Manter Estoque
 ### Valor Agregado
 O Funcionário conseguira realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
 ## Release 02 - visualizar o portfólio de serviços disponíveis
 > Data de inicio xx-xx-2022 Data de Fim xx-xx-2022
 ### Historias
-US05 * Manter Serviços
-US07 * Visualizar serviços disponíveis 
+* US05  Manter Serviços
+* US07  Visualizar serviços disponíveis 
 ### Valor Agregado
 O Funcionário poderá realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
 ## Release 03 - Agendamento
 > Data de inicio xx-xx-2022  Data de Fim xx-xx-2022
 
-US08 * Agendar visita técnica na loja
-US09 * Agendar uma visita técnica a domicilio
-US10 * Visualizar andamento do serviço
-US11 * Visualizar o portfólio de serviços disponíveis.
+* US08  Agendar visita técnica na loja
+* US09  Agendar uma visita técnica a domicilio
+* US10  Visualizar andamento do serviço
+* US11  Visualizar o portfólio de serviços disponíveis.
 ### Valor Agregado
 O Cliente poderá realizar o agendamento de uma Visita técnica na loja ou a domicilio e visualizará o andamento do serviço.
 
