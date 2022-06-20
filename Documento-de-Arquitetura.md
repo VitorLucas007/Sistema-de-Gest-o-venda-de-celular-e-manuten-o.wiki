@@ -14,10 +14,15 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Casos de uso | Descrição |
 | ------------ | --------- |
 | UCO1 Manter Serviços | Criar, alterar ou deletar um serviço | 
-| UCO2 Visualizar/Verificar estoque | Visualizar e Verificar estoque de produtos | 
-| UCO3 Registrar vendas | Registrar uma nova venda feita |
-| UCO4 Armazenar/Visualizar notas fiscais emitidas | Acessar notas fiscais dos serviços feitos |
-| UCO5 Fazer Login | Acessar as funcionalidades do sistema |
+| UCO2 Manter Estoque | Criar, alterar ou deletar produtos do estoque | 
+| UCO3 Armazenar/Visualizar notas fiscais emitidas | Acessar notas fiscais dos serviços feitos |
+| UCO4 Fazer Login | Acessar as funcionalidades do sistema |
+| UCO5 Manter Nota Fiscal | Criar, alterar ou deletar um Nota Fiscal |
+| UC06 | Visualizar Serviços | Visualizar serviços ofertados |
+| UC06 | Agendar Serviço | Agendar um serviço na loja ou domicilio |
+
+
+
 
 
 
