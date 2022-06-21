@@ -21,6 +21,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC06 | Visualizar Serviços | Visualizar serviços ofertados |
 | UC06 | Agendar Serviço | Agendar um serviço na loja ou domicilio |
 
+# 3. Visão Lógica
+## 3.1 Classes
+
 
 
 
