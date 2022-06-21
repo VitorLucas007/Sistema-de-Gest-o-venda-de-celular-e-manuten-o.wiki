@@ -56,6 +56,8 @@ O Cliente poderá realizar o agendamento de uma Visita técnica na loja ou a dom
 ### Valor Agregado
 O Funcionário poderá ter o controle do estoque da loja, cadastrar, atualizar e ver a saída de produtos. 
 
+[Protótipo Site](https://marvelapp.com/prototype/i81i3jh/screen/86978160)
+
 
 
 
