@@ -25,6 +25,7 @@
 ### Valor Agregado
 O Funcionário conseguira realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
+![Captura de tela de 2022-06-21 13-03-39](https://user-images.githubusercontent.com/102621823/174857832-17c87077-348e-4aca-bebf-7833ef83c6c5.png)
 
 
 
