@@ -37,6 +37,7 @@ O Funcionário conseguira realizar ações básicas como (cadastrar,deletar, edi
 ### Valor Agregado
 O Funcionário poderá realizar ações básicas como (cadastrar,deletar, editar e consultar) informações do sistema.
 
+![Captura de tela de 2022-06-21 13-03-39(1)](https://user-images.githubusercontent.com/102621823/174858848-a910597c-5f7e-4de0-b2db-18c4b8b706a8.png)
 
 ## Release 03 - Agendamento
 > Data de inicio xx-xx-2022  Data de Fim xx-xx-2022
