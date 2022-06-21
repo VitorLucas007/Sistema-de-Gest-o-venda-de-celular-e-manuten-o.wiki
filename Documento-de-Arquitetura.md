@@ -25,8 +25,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.1 Classes
 
 
-
-
+![0](https://user-images.githubusercontent.com/102621537/174859018-5943d342-b808-496d-a323-5c6f40864078.png)
 
 
 
