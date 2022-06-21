@@ -48,6 +48,7 @@ O Funcionário poderá realizar ações básicas como (cadastrar,deletar, editar
 
 ### Valor Agregado
 O Cliente poderá realizar o agendamento de uma Visita técnica na loja ou a domicilio e visualizará o andamento do serviço.
+![Captura de tela de 2022-06-21 13-25-01](https://user-images.githubusercontent.com/102621823/174860131-3b054d38-213e-4b07-858c-8ec42a7956e3.png)
 
 
 ## Release 04 - Controle de Estoque
