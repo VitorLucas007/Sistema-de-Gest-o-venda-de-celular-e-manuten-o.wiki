@@ -58,7 +58,7 @@ O Funcionário poderá ter o controle do estoque da loja, cadastrar, atualizar e
 
 [Protótipo Site](https://marvelapp.com/prototype/i81i3jh/screen/86978160)
 
-[Protótipo do Aplicativi](https://marvelapp.com/prototype/6i0e21j/screen/86978337)
+[Protótipo do Aplicativo](https://marvelapp.com/prototype/6i0e21j/screen/86978337)
 
 
 
