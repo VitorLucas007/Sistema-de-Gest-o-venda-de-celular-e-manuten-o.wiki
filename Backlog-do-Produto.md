@@ -58,6 +58,7 @@ O Cliente poderá realizar o agendamento de uma Visita técnica na loja ou a dom
 * US06  Manter Estoque
 ### Valor Agregado
 O Funcionário poderá ter o controle do estoque da loja, cadastrar, atualizar e ver a saída de produtos. 
+![Captura de tela de 2022-06-21 13-03-40](https://user-images.githubusercontent.com/102621823/174860794-bcd546f9-a814-4b94-a649-88c372f920dc.png)
 
 [Protótipo Site](https://marvelapp.com/prototype/i81i3jh/screen/86978160)
 
